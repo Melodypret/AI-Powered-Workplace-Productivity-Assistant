@@ -62,9 +62,6 @@ connection configured for the project. Do not place API keys or other
 secrets in frontend code, commit them to GitHub, or share them publicly.
 If local execution requires environment variables or backend
 configuration, follow the project's secure configuration instructions.
-Team Members
-- Project developer: \(Add your full name\)
-- Team: Individual project
 Responsible AI
 WorkWise AI provides AI-generated assistance, not guaranteed or
 independently verified facts. AI responses may contain errors or
